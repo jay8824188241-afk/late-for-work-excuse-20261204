@@ -5,7 +5,7 @@ import { join } from "node:path";
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 120 characters,
 // not only white space. This entry is a single 115-character line.
 const entry =
-  "Sorry I'm late; I followed a man in our uniform six blocks past the office before realizing he works at the bakery.";
+  "Sorry I'm late; I tailed a man in our uniform six blocks past the office before he clocked in at the bakery next door.";
 
 if (entry.length < 1 || entry.length > 120 || entry.trim().length === 0) {
   throw new Error(`entry violates the 1-120 character gate: ${entry.length} characters`);
